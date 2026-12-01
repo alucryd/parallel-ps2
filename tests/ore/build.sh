@@ -22,7 +22,7 @@ done
 SMELT_DIR=$(cd "$SMELT_DIR" && pwd)
 OXYROMON=$(cd "$SMELT_DIR/../.." && pwd)
 cargo build -q --release --manifest-path "$SMELT_DIR/Cargo.toml"
-cargo build -q --release --manifest-path "$OXYROMON/Cargo.toml" --bin orers
+cargo build -q --release --manifest-path "$OXYROMON/crates/ore-rs/Cargo.toml"
 
 LC="$ROOT/libretro/libretro-common"
 CC=${CC:-cc}
